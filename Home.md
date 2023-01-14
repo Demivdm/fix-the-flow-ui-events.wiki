@@ -1,1 +1,11 @@
 Bekijk hier mijn wiki!👀
+
+* [Analyseren🔎](https://github.com/Demivdm/fix-the-flow-ui-events/wiki/Analyseren%F0%9F%94%8E)
+
+* [Ontwerpen✏](https://github.com/Demivdm/fix-the-flow-ui-events/wiki/Ontwerpen%E2%9C%8F)
+
+* [Bouwen🛠](https://github.com/Demivdm/fix-the-flow-ui-events/wiki/Bouwen%F0%9F%9B%A0)
+
+* integreren
+
+* testen
