@@ -1,0 +1,3 @@
+# Testen
+
+Tijdens deze fase heb ik de website met de interacties eerst bekeken in mijn webbrowser. Hier werkt alles goed, het enige wat me opviel is dat de interacties beginnen met afspelen wanneer de gebruiker voor het eerst op de pagina komt. Dit is niet voor alle interacties zo. Verder werken de meeste interacties ook op een kleiner scherm/ telefoon. Alleen werkt bij de mobiele versie de hover als een klik.
