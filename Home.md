@@ -8,4 +8,4 @@ Bekijk hier mijn wiki!👀
 
 * [Integreren📥](https://github.com/Demivdm/fix-the-flow-ui-events/wiki/Integreren%F0%9F%93%A5)
 
-* testen
+* [Testen🧩](https://github.com/Demivdm/fix-the-flow-ui-events/wiki/Testen%F0%9F%A7%A9)
