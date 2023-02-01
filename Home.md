@@ -6,6 +6,6 @@ Bekijk hier mijn wiki!👀
 
 * [Bouwen🛠](https://github.com/Demivdm/fix-the-flow-ui-events/wiki/Bouwen%F0%9F%9B%A0)
 
-* integreren
+* [Integreren📥](https://github.com/Demivdm/fix-the-flow-ui-events/wiki/Integreren%F0%9F%93%A5)
 
 * testen
